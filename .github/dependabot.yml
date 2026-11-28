@@ -17,9 +17,9 @@ updates:
       interval: "daily"
     assignees:
       - "attajak"
-  - package-ecosystem: "gitsubmodule"
-    directory: "/"
-    schedule:
-      interval: "daily"
-    assignees:
-      - "attajak"
+#  - package-ecosystem: "gitsubmodule"
+#    directory: "/"
+#    schedule:
+#      interval: "daily"
+#    assignees:
+#      - "attajak"
