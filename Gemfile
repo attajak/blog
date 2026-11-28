@@ -18,10 +18,11 @@ gem "minima", :github => "jekyll/minima", :branch => "master"
 group :jekyll_plugins do
   gem "jekyll-compose"
   gem "jekyll-feed"
+  gem "jekyll-import"
   gem "jekyll-seo-tag"
   gem "jekyll-sitemap"
   # gem "jekyll-remote-theme"
-  gem "octopress", "~> 3.0"
+  gem "octopress"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
@@ -38,4 +39,5 @@ gem "wdm", "~> 0.1.1", :platforms => [:windows]
 # do not have a Java counterpart.
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
-gem "faraday-retry", "~> 2.4"
+# Middleware
+gem "faraday-retry"
